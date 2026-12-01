@@ -49,7 +49,7 @@ Render → **ai-platform-frontend-uaaa** → Custom Domains → **remove** rowea
 
 ## After setup
 
-- Site: **https://roweai.ca**
-- App (billing/login): **https://ai-platform-frontend-uaaa.onrender.com**
+- Site: **https://roweai.ca** — the official SimpleTale website, developed by Rowe AI.
+- Windows installer served from the site: `downloads/SimpleTale-Setup.exe`
 
 Pushes to `main` auto-deploy from the `main` branch (root folder).

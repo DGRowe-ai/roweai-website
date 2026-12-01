@@ -3,1075 +3,324 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
-  <meta http-equiv="Expires" content="0" />
-  <title>Rowe AI – Smart Chatbots &amp; Voicebots for Small Business</title>
-  <meta name="description" content="Rowe AI chatbots and voicebots answer customer questions 24/7 on your website and phone line. Start your free 30-day trial today." />
+  <title>SimpleTale — Book Creation Software for Stories That Come to Life</title>
+  <meta name="description" content="SimpleTale is fantasy-inspired book creation software from Rowe AI. Write chapters and pages, add images, audio, and video, read your book as readers will, and export to PDF. For authors, students, teachers, and storytellers." />
+  <link rel="canonical" href="https://roweai.ca/" />
+  <meta name="theme-color" content="#07111f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SimpleTale" />
+  <meta property="og:title" content="SimpleTale — Where stories aren't just told. They come to life." />
+  <meta property="og:description" content="Book creation software for fantasy writing, interactive stories, lessons, cookbooks, and every other book you want to build. Developed by Rowe AI." />
+  <meta property="og:url" content="https://roweai.ca/" />
+  <meta property="og:image" content="https://roweai.ca/photos%20for%20website/SimpleTalewebsitetop.webp" />
+  <meta property="og:image:alt" content="SimpleTale artwork: an open scroll between a knight, a dragon, a storybook, a ship, and people at work." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SimpleTale — Book creation software by Rowe AI" />
+  <meta name="twitter:description" content="Create books, chapters, and pages. Add images, GIFs, audio, and video. Preview in reader mode and export to PDF." />
+  <meta name="twitter:image" content="https://roweai.ca/photos%20for%20website/SimpleTalewebsitetop.webp" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
-  <style>
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: #ffffff;
-      color: #000000;
-      font-family: "Playfair Display", "Roboto", Georgia, serif;
-      line-height: 1.7;
-      text-align: center;
-      overflow-x: hidden;
-    }
-
-    /* Center and constrain content */
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 20px;
-    }
-
-    img {
-      max-width: 100%;
-      height: auto;
-      display: block;
-      margin: 0 auto;
-    }
-
-    .site-header {
-      background: #008080;
-      padding: 2.5rem 1.5rem 3rem;
-      text-align: center;
-      width: 100%;
-    }
-
-    .site-header img {
-      max-width: min(420px, 85vw);
-      margin: 0 auto;
-    }
-
-    main {
-      padding: 2rem 0 3rem;
-    }
-
-    .hero {
-      text-align: center;
-      margin-bottom: 3rem;
-    }
-
-    .hero h1 {
-      font-size: clamp(2rem, 5vw, 3rem);
-      font-weight: 700;
-      margin: 0 0 1.75rem;
-      letter-spacing: 0.02em;
-    }
-
-    .hero-slogan {
-      width: 100%;
-      max-width: 520px;
-      margin: 0 auto;
-      border-radius: 8px;
-    }
-
-    .text-box {
-      border: 2px solid #008080;
-      border-radius: 10px;
-      padding: 1.75rem 2rem;
-      margin: 2.5rem auto;
-      background: #fafafa;
-      font-family: "Roboto", sans-serif;
-      font-size: 1.05rem;
-      font-weight: 400;
-      line-height: 1.8;
-      width: 100%;
-      max-width: 100%;
-      text-align: center;
-    }
-
-    .text-box p {
-      margin: 0 0 1.25rem;
-    }
-
-    .text-box p:last-child {
-      margin-bottom: 0;
-    }
-
-    .text-box h2 {
-      font-family: "Playfair Display", serif;
-      font-size: clamp(1.35rem, 3.5vw, 1.75rem);
-      font-weight: 600;
-      margin: 0 0 1rem;
-      line-height: 1.35;
-    }
-
-    .text-box ul {
-      display: inline-block;
-      margin: 0 0 1.25rem;
-      padding-left: 1.35rem;
-      text-align: left;
-    }
-
-    .text-box li {
-      margin-bottom: 0.35rem;
-    }
-
-    .text-box .text-emphasis {
-      font-weight: 500;
-    }
-
-    .section-image {
-      width: 100%;
-      max-width: 480px;
-      margin: 2.5rem auto;
-      border-radius: 8px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-    }
-
-    .cta-box {
-      text-align: center;
-      font-size: 1.15rem;
-      font-weight: 500;
-    }
-
-    .register-wrap {
-      text-align: center;
-      margin: 2.5rem 0 0.75rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 1rem;
-    }
-
-    .plan-section {
-      margin: 2.5rem auto 1rem;
-      max-width: 1100px;
-      width: 100%;
-      scroll-margin-top: 1.5rem;
-    }
-
-    .plan-section h2 {
-      font-family: "Playfair Display", serif;
-      font-size: clamp(1.5rem, 4vw, 2rem);
-      font-weight: 600;
-      margin: 0 0 0.5rem;
-    }
-
-    .plan-section .plan-intro {
-      font-family: "Roboto", sans-serif;
-      font-size: 1rem;
-      color: #555555;
-      margin: 0 auto 1.75rem;
-      max-width: 520px;
-    }
-
-    .plan-group {
-      margin: 0 0 2.5rem;
-    }
-
-    .plan-group:last-of-type {
-      margin-bottom: 0;
-    }
-
-    .plan-group-title {
-      font-family: "Playfair Display", serif;
-      font-size: clamp(1.25rem, 3vw, 1.6rem);
-      font-weight: 600;
-      color: #006666;
-      margin: 0 0 0.4rem;
-      text-align: center;
-    }
-
-    .plan-group-intro {
-      font-family: "Roboto", sans-serif;
-      font-size: 0.95rem;
-      color: #555555;
-      margin: 0 auto 1.25rem;
-      max-width: 640px;
-      text-align: center;
-      line-height: 1.55;
-    }
-
-    .plan-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.25rem;
-      text-align: left;
-    }
-
-    .plan-grid--single {
-      grid-template-columns: 1fr;
-      max-width: 520px;
-      margin: 0 auto;
-    }
-
-    .plan-card {
-      display: flex;
-      flex-direction: column;
-      border: 2px solid #008080;
-      border-radius: 12px;
-      padding: 1.5rem 1.25rem;
-      background: #fafafa;
-      font-family: "Roboto", sans-serif;
-    }
-
-    .plan-card--featured {
-      border-color: #006666;
-      box-shadow: 0 6px 24px rgba(0, 128, 128, 0.12);
-    }
-
-    .plan-card h3,
-    .plan-card h4 {
-      font-family: "Playfair Display", serif;
-      font-size: 1.5rem;
-      font-weight: 600;
-      margin: 0 0 0.35rem;
-      text-align: center;
-      color: #000000;
-    }
-
-    .plan-card h4 {
-      font-size: 1.35rem;
-    }
-
-    .plan-price {
-      font-size: 1.75rem;
-      font-weight: 500;
-      color: #008080;
-      margin: 0 0 0.25rem;
-      text-align: center;
-    }
-
-    .plan-trial {
-      font-size: 0.9rem;
-      color: #555555;
-      margin: 0 0 0.75rem;
-      text-align: center;
-    }
-
-    .plan-tagline {
-      font-size: 0.95rem;
-      color: #333333;
-      margin: 0 0 1rem;
-      text-align: center;
-      font-weight: 500;
-      line-height: 1.45;
-    }
-
-    .plan-features {
-      margin: 0 0 1rem;
-      padding-left: 1.15rem;
-      color: #333333;
-      font-size: 0.92rem;
-      line-height: 1.5;
-      flex: 1;
-    }
-
-    .plan-features li {
-      margin-bottom: 0.4rem;
-    }
-
-    .plan-features li:last-child {
-      margin-bottom: 0;
-    }
-
-    .plan-best-for {
-      font-size: 0.88rem;
-      color: #555555;
-      line-height: 1.5;
-      margin: 0 0 1.25rem;
-      text-align: left;
-    }
-
-    .plan-best-for strong {
-      color: #006666;
-      font-weight: 500;
-    }
-
-    .plan-card .plan-buttons {
-      margin-top: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
-
-    .plan-card button {
-      width: 100%;
-      border: none;
-      border-radius: 999px;
-      background: #008080;
-      color: #ffffff;
-      font-family: "Roboto", sans-serif;
-      font-size: 0.95rem;
-      font-weight: 500;
-      padding: 0.85rem 1rem;
-      cursor: pointer;
-      transition: background 0.2s ease, transform 0.15s ease;
-    }
-
-    .plan-card button:hover,
-    .plan-card button:focus {
-      background: #006666;
-      transform: translateY(-1px);
-    }
-
-    .plan-card button:disabled {
-      opacity: 0.65;
-      cursor: wait;
-      transform: none;
-    }
-
-    .plan-checkout-status {
-      font-family: "Roboto", sans-serif;
-      font-size: 0.95rem;
-      color: #555555;
-      min-height: 1.5rem;
-      margin: 1rem auto 0;
-      max-width: 520px;
-    }
-
-    .plan-checkout-status.is-error {
-      color: #b42318;
-    }
-
-    .plan-coupon-wrap {
-      margin: 0 auto 1.5rem;
-      max-width: 420px;
-      text-align: left;
-    }
-
-    .plan-coupon-wrap label {
-      display: block;
-      font-family: "Roboto", sans-serif;
-      font-size: 0.95rem;
-      font-weight: 500;
-      color: #333333;
-      margin-bottom: 0.4rem;
-    }
-
-    .plan-coupon-wrap input {
-      width: 100%;
-      box-sizing: border-box;
-      border: 1px solid #cccccc;
-      border-radius: 8px;
-      padding: 0.75rem 0.9rem;
-      font-family: "Roboto", sans-serif;
-      font-size: 1rem;
-      color: #111111;
-      background: #ffffff;
-    }
-
-    .plan-coupon-wrap input:focus {
-      outline: 2px solid #008080;
-      outline-offset: 1px;
-      border-color: #008080;
-    }
-
-    .plan-coupon-note {
-      font-family: "Roboto", sans-serif;
-      font-size: 0.85rem;
-      color: #666666;
-      line-height: 1.45;
-      margin: 0.5rem 0 0;
-    }
-
-    .demo-btn {
-      display: inline-block;
-      background: #ffffff;
-      color: #008080;
-      font-family: "Roboto", sans-serif;
-      font-size: 1.25rem;
-      font-weight: 500;
-      text-decoration: none;
-      padding: 1rem 3rem;
-      border-radius: 999px;
-      border: 2px solid #008080;
-      transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
-      max-width: 100%;
-    }
-
-    .demo-btn:hover,
-    .demo-btn:focus {
-      background: #008080;
-      color: #ffffff;
-      transform: translateY(-2px);
-    }
-
-    .cta-note {
-      max-width: 520px;
-      margin: 0 auto 3.5rem;
-      font-family: "Roboto", sans-serif;
-      font-size: 0.9rem;
-      color: #555555;
-      line-height: 1.5;
-    }
-
-    .register-btn {
-      display: inline-block;
-      background: #008080;
-      color: #ffffff;
-      font-family: "Roboto", sans-serif;
-      font-size: 1.25rem;
-      font-weight: 500;
-      text-decoration: none;
-      padding: 1rem 3rem;
-      border-radius: 999px;
-      transition: background 0.2s ease, transform 0.15s ease;
-      max-width: 100%;
-    }
-
-    .register-btn:hover,
-    .register-btn:focus {
-      background: #006666;
-      transform: translateY(-2px);
-    }
-
-    .contact {
-      text-align: center;
-      margin-bottom: 3rem;
-      font-family: "Roboto", sans-serif;
-    }
-
-    .contact h2 {
-      font-family: "Playfair Display", serif;
-      font-size: 1.75rem;
-      margin: 0 0 1rem;
-      font-weight: 600;
-    }
-
-    .contact p {
-      margin: 0.35rem 0;
-      font-size: 1.05rem;
-    }
-
-    .contact a {
-      color: #008080;
-      text-decoration: none;
-    }
-
-    .contact a:hover,
-    .contact a:focus {
-      text-decoration: underline;
-    }
-
-    .site-footer {
-      text-align: center;
-      padding: 1.5rem;
-      background: #f5f5f5;
-      border-top: 1px solid #e0e0e0;
-      font-family: "Roboto", sans-serif;
-      font-size: 0.95rem;
-      color: #333333;
-    }
-
-    .site-footer p {
-      margin: 0.35rem 0;
-    }
-
-    .site-footer a {
-      color: #008080;
-      text-decoration: none;
-    }
-
-    .site-footer a:hover,
-    .site-footer a:focus {
-      text-decoration: underline;
-    }
-
-    .legal-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem 1rem;
-      justify-content: center;
-      line-height: 1.6;
-      margin: 0.75rem auto;
-      max-width: 820px;
-    }
-
-    .login-note {
-      font-family: "Roboto", sans-serif;
-      font-size: 0.95rem;
-      margin: 0 auto 1rem;
-      max-width: 520px;
-    }
-
-    .login-note a {
-      color: #008080;
-      text-decoration: none;
-    }
-
-    .login-note a:hover,
-    .login-note a:focus {
-      text-decoration: underline;
-    }
-
-    .login-note-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem 1rem;
-      justify-content: center;
-      margin-top: 0.5rem;
-    }
-
-    /* Chat widget: small bubble, panel must not cover whole screen on mobile */
-    #chat-bubble {
-      position: fixed !important;
-      bottom: 16px !important;
-      right: 16px !important;
-      z-index: 999998 !important;
-    }
-
-    #rowe-ai-chat-widget,
-    #loki-widget {
-      position: fixed !important;
-      bottom: 84px !important;
-      right: 16px !important;
-      left: auto !important;
-      top: auto !important;
-      width: min(340px, calc(100vw - 32px)) !important;
-      height: min(460px, calc(100vh - 120px)) !important;
-      max-height: 70vh !important;
-      z-index: 999999 !important;
-    }
-
-    /* Desktop / laptop: keep images comfortably sized */
-    @media (min-width: 601px) {
-      .hero-slogan {
-        max-width: 480px;
-      }
-
-      .section-image {
-        max-width: 440px;
-      }
-    }
-
-    /* Mobile adjustments */
-    @media (max-width: 600px) {
-      .container {
-        padding: 10px;
-      }
-
-      body {
-        padding: 10px;
-      }
-
-      main {
-        padding: 1.5rem 0 2rem;
-      }
-
-      .site-header {
-        padding: 2rem 1rem 2.5rem;
-      }
-
-      .hero-slogan {
-        max-width: 92vw;
-      }
-
-      .section-image {
-        max-width: 100%;
-        margin: 1.75rem auto;
-      }
-
-      .register-btn,
-      .demo-btn {
-        font-size: 1.1rem;
-        padding: 0.9rem 2rem;
-        width: 100%;
-        max-width: 320px;
-      }
-
-      .plan-grid {
-        grid-template-columns: 1fr;
-        max-width: 420px;
-        margin: 0 auto;
-      }
-
-      .plan-grid--single {
-        max-width: 420px;
-      }
-
-      .plan-card button {
-        font-size: 1.05rem;
-        padding: 0.95rem 1rem;
-      }
-
-      .contact h2 {
-        font-size: 1.5rem;
-      }
-
-      #rowe-ai-chat-widget,
-      #loki-widget {
-        width: calc(100vw - 32px) !important;
-        height: min(400px, 58vh) !important;
-        max-height: 58vh !important;
-        right: 16px !important;
-        left: 16px !important;
-      }
-
-      .text-box {
-        padding: 1.25rem 1rem;
-        margin: 1.75rem auto;
-        font-size: 1rem;
-      }
-
-      .hero {
-        margin-bottom: 2rem;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/site.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SimpleTale",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Windows",
+    "description": "Fantasy-inspired book creation software for authors, students, teachers, storytellers, and anyone building a book. Create chapters and pages, add multimedia, preview in reader mode, and export to PDF.",
+    "url": "https://roweai.ca/",
+    "downloadUrl": "https://roweai.ca/downloads/SimpleTale-Setup.exe",
+    "image": "https://roweai.ca/photos%20for%20website/SimpleTalewebsitetop.webp",
+    "author": {
+      "@type": "Organization",
+      "name": "Rowe AI",
+      "url": "https://roweai.ca/",
+      "email": "contact@roweai.ca"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://roweai.ca/#download",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#overview">Skip to content</a>
   <header class="site-header">
-    <img src="photos for website/rowe-ai-logo.png" alt="Rowe AI logo" />
+    <a class="brand" href="/">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M6 6h8.5c2.8 0 5 1.9 5 4.6V26H11.5C8.7 26 6 24.2 6 21.2V6z" fill="#f6edd8" stroke="#e4c36a"/>
+        <path d="M16 6h10v15c0 2.4-2 4-4.4 4H16" fill="#e7d7b4" stroke="#e4c36a"/>
+      </svg>
+      SimpleTale
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="#overview">Overview</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="/downloads/SimpleTale-Setup.exe">Download</a>
+    </nav>
   </header>
 
-  <div class="container">
-    <main>
-      <section class="hero">
-        <h1>Rowe AI: Smart Chatbots &amp; Voicebots for Small Business</h1>
-        <img
-          class="hero-slogan"
-          src="photos for website/new-slogan.png"
-          alt="Rowe AI slogan"
-        />
-      </section>
-
-      <div class="text-box">
-        <p>Tired of answering the same customer questions all day &mdash;</p>
-        <p>&ldquo;What time are you open?&rdquo;<br />
-        &ldquo;Where are you located?&rdquo;<br />
-        &ldquo;How much is this?&rdquo;</p>
-        <p>These questions matter, but they interrupt your work. Whether you&rsquo;re in the middle of a haircut, preparing a lunch order, tattooing a client, or handling any hands-on service, stopping to answer the phone breaks your flow.</p>
-        <p class="text-emphasis">Rowe AI solves that.</p>
-      </div>
-
-      <div class="text-box">
-        <h2>Chatbot &mdash; Your 24/7 Website Assistant</h2>
-        <p>Our chatbot lives on your website and talks with visitors the moment they have a question. It never sleeps, never takes breaks, and never calls in sick. Think of it as a friendly front-desk assistant that works around the clock&mdash;so your customers get answers while you stay focused on the work in front of you.</p>
-        <p>Unlike our phone plans, the chatbot is not split into Starter, Pro, or Premium. Every Chatbot subscription includes the full experience: natural conversations, lead capture, brand personality, and the tools you need to keep improving how it helps your customers.</p>
-        <p>Start your free 30-day trial &mdash; after that, it&rsquo;s just $40/month.<br />
-        For the cost of a takeout dinner, you get your time back.</p>
-      </div>
-
+  <main>
+    <section class="hero" aria-label="SimpleTale">
       <img
-        class="section-image"
-        src="photos for website/chat-widget.jpeg"
-        alt="Rowe AI chat widget preview"
+        class="hero-art"
+        src="photos%20for%20website/SimpleTalewebsitetop.webp"
+        alt="SimpleTale. Where stories aren't just told. They come to life. The artwork shows a knight, a dragon, children's books, a cookbook, a sailing ship, a compass, and people planning and investigating."
       />
+      <div class="hero-copy">
+        <p class="eyebrow">Developed by Rowe AI</p>
+        <h1>SimpleTale</h1>
+        <p class="tagline">Where stories aren't just told.<br />They come to life.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="#download">Download SimpleTale</a>
+          <a class="btn btn-ghost" href="#overview">Learn More</a>
+        </div>
+      </div>
+    </section>
 
-      <div class="text-box">
-        <p>What your chatbot does:</p>
-        <ul>
-          <li>Answers questions using the information you provide about your business</li>
-          <li>Holds natural back-and-forth conversations with website visitors</li>
-          <li>Collects names, contact details, and appointment requests</li>
-          <li>Captures leads so you can follow up with interested customers</li>
-          <li>Matches your brand with custom personality and tone settings</li>
-          <li>Keeps a clear history of every chat so nothing gets lost</li>
-          <li>Shows conversation insights so you can spot common questions and new opportunities</li>
-          <li>Gives you a full dashboard, preview window, and simple install guide</li>
+    <section id="overview">
+      <div class="section-head">
+        <div class="rule" aria-hidden="true">✦</div>
+        <h2>A library you build yourself</h2>
+        <p>SimpleTale is a fantasy-inspired digital book creation platform. You make the book. The pages, the pictures, the sound, and the shape of the story stay in your hands.</p>
+      </div>
+      <div class="panel">
+        <p>Open a book, give it chapters, and fill the pages. Write a novel, a campaign guide, a lesson, a family cookbook, a training manual, or a picture book. When the page needs more than words, add an image, a GIF, audio, or video. When you want to see it the way a reader will, switch to reader mode. When it is finished, export a PDF.</p>
+        <p>SimpleTale is for everyone who wants to make a book, from a first story to a world you have been building for years. Beginners get a clear path: book, chapter, page. Experienced writers get a place to keep a long work organized and ready to read.</p>
+        <p>It is designed for:</p>
+        <ul class="audience">
+          <li>Authors</li>
+          <li>Writers</li>
+          <li>Students</li>
+          <li>Teachers</li>
+          <li>Storytellers</li>
+          <li>Hobbyists</li>
+          <li>World Builders</li>
+          <li>RPG Creators</li>
+          <li>Interactive Story Creators</li>
+          <li>Educational Content Authors</li>
+          <li>Cookbook Creators</li>
+          <li>Children's Book Creators</li>
+          <li>Training Manual Authors</li>
         </ul>
-        <p>You might even discover new services customers are asking for &mdash; and add them to grow your business.</p>
       </div>
+    </section>
 
-      <img
-        class="section-image"
-        src="photos for website/client-dashboard.jpeg"
-        alt="Rowe AI client dashboard preview"
-      />
+    <section id="gallery">
+      <div class="section-head">
+        <div class="rule" aria-hidden="true">✦</div>
+        <h2>Walk through the application</h2>
+        <p>These screenshots follow SimpleTale in order, from the world of the book to the page where the writing happens. Select any image to enlarge it.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <button type="button" aria-label="Enlarge screenshot 1, the welcome art" data-shot data-src="photos%20for%20website/1.png" data-alt="SimpleTale home artwork of an open book filled with stories, recipes, adventure, and guides." data-caption="The welcome art: one open book holding children's stories, recipes, high adventure, and practical guides.">
+            <img src="photos%20for%20website/1.png" alt="SimpleTale home artwork. An open book shows alphabet blocks and a teddy bear, a cooking pot, a ship and sea monster, and labels for stories, adventure, and recipes. A knight and dragon rise above the pages." />
+          </button>
+          <figcaption>
+            <span class="shot-index">1</span>
+            <p>The welcome art. SimpleTale opens like a storybook that can hold any kind of work: children's stories, recipes from the heart, adventures, and guides you build for other people.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <button type="button" aria-label="Enlarge screenshot 2, the main menu" data-shot data-src="photos%20for%20website/2.png" data-alt="SimpleTale main menu with Create Book, My Books, and Settings." data-caption="The main menu, set on the right-hand page: Create Book, My Books, and Settings.">
+            <img src="photos%20for%20website/2.png" alt="The SimpleTale main menu inside an illustrated open book. Buttons read Create Book, My Books, and Settings, beside a knight, alphabet blocks, and a cooking scene." />
+          </button>
+          <figcaption>
+            <span class="shot-index">2</span>
+            <p>The main menu lives on the open page. Create a book, return to the ones you already have, or open Settings, with the library shelves waiting at the edge of the screen.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <button type="button" aria-label="Enlarge screenshot 3, My Books" data-shot data-src="photos%20for%20website/3.png" data-alt="My Books screen with a search field and a book titled Elder Wars." data-caption="My Books: search the library, then open, edit, or remove a book.">
+            <img src="photos%20for%20website/3.png" alt="The My Books screen on a parchment scroll. A search box sits above a book card titled Elder Wars, with edit and delete controls, inside a study of clocks, maps, and books." />
+          </button>
+          <figcaption>
+            <span class="shot-index">3</span>
+            <p>My Books is your shelf. Search the library by name, open a title such as Elder Wars, and edit or remove it from a study of scrolls, clocks, and star charts.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <button type="button" aria-label="Enlarge screenshot 4, the page editor" data-shot data-src="photos%20for%20website/4.png" data-alt="Page editor showing written prose beside an added battle illustration." data-caption="The page editor: write the page, save it, switch to view mode, and attach media.">
+            <img src="photos%20for%20website/4.png" alt="The page contents editor. The left page shows Page 78 titled War with a short paragraph. The right page has an Add Media button and a battle illustration." />
+          </button>
+          <figcaption>
+            <span class="shot-index">4</span>
+            <p>The page editor is where a scene becomes a page. Write the prose, save it, switch to view mode to read it, and add media — here, artwork placed beside a page called War.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="enlarge-note">Select a screenshot to open it larger. Use the arrows to move through the set.</p>
+    </section>
 
-      <div class="text-box">
-        <h2>Voicebot &mdash; Your AI Phone Receptionist</h2>
-        <p>Now available: Rowe AI&rsquo;s Voicebot.</p>
-        <p>Your AI receptionist answers your business phone line automatically. It greets callers, shares store hours, location, pricing, and service details, and takes appointment requests &mdash; all while you stay focused on your work.</p>
-        <p>No more interruptions.<br />
-        No more missed calls.<br />
-        No more repeating the same information all day.</p>
-        <p>Choose the Voicebot tier that fits your business: Starter for simple coverage, Pro for richer conversations and lead capture, or Premium for multi-location support and ongoing optimization.</p>
-        <p>Start your free 30-day trial &mdash; after that, plans start at $100/month.</p>
-        <p>Perfect for:</p>
+    <section id="features">
+      <div class="section-head">
+        <div class="rule" aria-hidden="true">✦</div>
+        <h2>What you can make</h2>
+        <p>SimpleTale keeps a book in the order a reader expects, and gives you the tools to fill it.</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <svg class="feature-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h8c3 0 5 2 5 5v17H12c-2.5 0-6-1.5-6-5V5zM16 5h10v17c0 3-2 5-5 5H16" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Books</h3>
+          <p>Create a book and keep each project on its own shelf. A novel, a campaign, a class reader, and a cookbook can live side by side in My Books.</p>
+        </article>
+        <article class="feature">
+          <svg class="feature-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 6h16v4H8zM8 14h16v4H8zM8 22h16v4H8z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Chapters</h3>
+          <p>Build the structure of the book one chapter at a time. Name them, reorder the telling, and open a chapter when you are ready to write inside it.</p>
+        </article>
+        <article class="feature">
+          <svg class="feature-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4h11l5 5v19H9z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M19 4v6h6M12 16h8M12 21h8" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Pages</h3>
+          <p>Create unlimited pages. A single illustrated spread or a long chapter both fit, and each page can hold the writing for that moment in the book.</p>
+        </article>
+        <article class="feature">
+          <svg class="feature-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 7h18M7 13h12M7 19h18M7 25h10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Table of Contents</h3>
+          <p>SimpleTale builds a table of contents from the chapters and pages you create, so you and your readers can move through the book without hunting for a scene.</p>
+        </article>
+        <article class="feature">
+          <svg class="feature-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 24l2-8L22 6l4 4L14 20l-8 2z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Page Editor</h3>
+          <p>Write and revise on the page, then save. The editor is the desk: prose on one side, and room for the media that belongs with it.</p>
+        </article>
+        <article class="feature">
+          <svg class="feature-icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M19 19l6 6" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Search</h3>
+          <p>Search books, chapters, and pages. Find the volume on your shelf or the chapter you named last week without opening every book by hand.</p>
+        </article>
+        <article class="feature">
+          <svg class="feature-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16s5-8 12-8 12 8 12 8-5 8-12 8S4 16 4 16z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Reader Mode</h3>
+          <p>Preview a book the way a reader will see it. View mode sets the editing controls aside so you can read the page, then return to edit when something needs another pass.</p>
+        </article>
+        <article class="feature">
+          <svg class="feature-icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="7" width="14" height="12" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 12h8M20 17h8M8 24h16" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Multimedia</h3>
+          <p>Bring a page to life with media you add yourself:</p>
+          <ul>
+            <li>Images</li>
+            <li>GIFs</li>
+            <li>Audio</li>
+            <li>Video</li>
+          </ul>
+        </article>
+        <article class="feature">
+          <svg class="feature-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h10l6 6v18H8z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M17 4v7h7" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>PDF Export</h3>
+          <p>Export a finished book to PDF, including a table of contents drawn from the structure of the book, so you can share or print a copy.</p>
+        </article>
+        <article class="feature">
+          <svg class="feature-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 22V10l10-5 10 5v12l-10 5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 10l10 5 10-5M16 15v12" stroke="currentColor" stroke-width="1.6"/></svg>
+          <h3>Automatic Organization</h3>
+          <p>Books hold chapters, and chapters hold pages. SimpleTale keeps that structure for you, so a long project stays a book instead of a pile of loose files.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="download-panel panel">
+        <div class="rule" aria-hidden="true">✦</div>
+        <h2>Download SimpleTale</h2>
+        <p>The Windows edition is ready. Install it, create a book, and start writing on your own computer. Your library stays on your device.</p>
+        <div class="download-actions">
+          <a class="btn btn-gold" href="/downloads/SimpleTale-Setup.exe">Download for Windows</a>
+          <p class="file-note">SimpleTale-Setup.exe · 64-bit Windows 10 or later</p>
+        </div>
+        <div class="soon">
+          <article>
+            <strong>Android Version</strong>
+            Coming Soon
+          </article>
+          <article>
+            <strong>Web Version</strong>
+            Coming Soon
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about-panel panel">
+        <div class="rule" aria-hidden="true">✦</div>
+        <h2>About Rowe AI</h2>
+        <p>SimpleTale is developed by Rowe AI.</p>
+        <p>Rowe AI is a software creator focused on storytelling, creativity, productivity, and innovative digital experiences. SimpleTale is our flagship: a place to build books that feel alive, with a library's sense of craft and a storyteller's sense of play.</p>
+        <p>This website is the official home of SimpleTale. Here you can see the application, download the Windows installer, and read how your books are kept.</p>
+      </div>
+    </section>
+
+    <section id="restricted" aria-labelledby="restricted-heading">
+      <div class="policy-band panel">
+        <div class="rule" aria-hidden="true">✦</div>
+        <h2 id="restricted-heading">Restricted use</h2>
+        <p>SimpleTale is a tool for lawful creative work. It may not be used:</p>
         <ul>
-          <li>Barbershops</li>
-          <li>Tattoo studios</li>
-          <li>Restaurants</li>
-          <li>Trades</li>
-          <li>Clinics</li>
-          <li>Any business that gets constant phone calls</li>
+          <li>By terrorist organizations.</li>
+          <li>For unlawful activity.</li>
+          <li>For criminal activity.</li>
+          <li>For content that supports violence or terrorism.</li>
+          <li>In a jurisdiction where offering, downloading, or using the software would violate applicable law, including sanctions.</li>
         </ul>
-        <p>Your voicebot works 24/7, even while you sleep.</p>
+        <p><a href="/restricted-use/">Read the Restricted Use Policy</a></p>
       </div>
+    </section>
 
-      <div class="text-box">
-        <h2>Duo Bundle &mdash; Chatbot + Voicebot</h2>
-        <p>Get the full website chatbot plus your chosen Voicebot tier together&mdash;starting at $130/month.<br />
-        One dashboard.<br />
-        One brand.<br />
-        One seamless customer experience across your website and phone line.</p>
-        <p class="text-emphasis">Start your free 30-day trial on any plan.</p>
+    <section id="contact">
+      <div class="section-head">
+        <div class="rule" aria-hidden="true">✦</div>
+        <h2>Contact</h2>
+        <p>Write to us about SimpleTale, the website, or support. There is no form to fill in. Email is enough.</p>
       </div>
-
-      <img
-        class="section-image"
-        src="photos for website/loki-image.png"
-        alt="Loki chatbot character"
-      />
-
-      <div class="register-wrap">
-        <a class="demo-btn" href="/instant-demo/">Try Demo</a>
+      <div class="contact-grid">
+        <article>
+          <h3>Contact email</h3>
+          <p><a href="mailto:contact@roweai.ca">contact@roweai.ca</a></p>
+        </article>
+        <article>
+          <h3>Support email</h3>
+          <p><a href="mailto:support@roweai.ca">support@roweai.ca</a></p>
+        </article>
+        <article>
+          <h3>Website</h3>
+          <p><a href="https://roweai.ca/">roweai.ca</a><br />Official website of SimpleTale, developed by Rowe AI.</p>
+        </article>
       </div>
-
-      <section class="plan-section" id="plans" aria-labelledby="plan-heading">
-        <h2 id="plan-heading">Choose Your Plan</h2>
-        <p class="plan-intro">Start your free 30-day trial on any plan. Secure checkout takes about a minute.</p>
-        <div class="plan-coupon-wrap">
-          <label for="founders-coupon-code">Founders coupon (optional)</label>
-          <input
-            id="founders-coupon-code"
-            type="text"
-            placeholder="Enter coupon code"
-            autocomplete="off"
-            spellcheck="false"
-          />
-          <p class="plan-coupon-note">
-            $10 off permanently on Voicebot and Duo plans. Does not apply to Chatbot.
-            Invalid codes are ignored and full price is charged.
-          </p>
-        </div>
-        <div class="plan-group">
-          <h3 class="plan-group-title">Chatbot</h3>
-          <p class="plan-group-intro">
-            One complete website assistant&mdash;not limited by phone tiers.
-            Every Chatbot plan includes the full conversation experience.
-          </p>
-          <div class="plan-grid plan-grid--single">
-            <article class="plan-card">
-              <h4>Chatbot</h4>
-              <p class="plan-price">$40/month</p>
-              <p class="plan-trial">30-day free trial</p>
-              <p class="plan-tagline">Your website&rsquo;s always-on assistant</p>
-              <ul class="plan-features">
-                <li>Answers visitor questions using your business information</li>
-                <li>Holds natural back-and-forth conversations</li>
-                <li>Collects contact details and appointment requests</li>
-                <li>Captures leads so you can follow up with confidence</li>
-                <li>Custom personality that matches your brand</li>
-                <li>Chat history, insights, and a full client dashboard</li>
-              </ul>
-              <p class="plan-best-for">
-                <strong>Best for:</strong> Any business with a website that wants to help visitors instantly&mdash;without adding staff or answering the same questions all day.
-              </p>
-              <div class="plan-buttons">
-                <button type="button" data-plan="chatbot">Start Chatbot Trial — $40/month</button>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="plan-group">
-          <h3 class="plan-group-title">Voicebot</h3>
-          <p class="plan-group-intro">
-            Your AI phone receptionist. Choose the tier that matches how you want calls handled.
-          </p>
-          <div class="plan-grid">
-            <article class="plan-card">
-              <h4>Starter</h4>
-              <p class="plan-price">$100/month</p>
-              <p class="plan-trial">30-day free trial</p>
-              <p class="plan-tagline">A simple AI receptionist that handles the basics with care</p>
-              <ul class="plan-features">
-                <li>Answers common questions from your business information</li>
-                <li>Collects basic appointment details from callers</li>
-                <li>Keeps conversations short, clear, and easy to follow</li>
-                <li>Uses a friendly default personality right out of the box</li>
-                <li>Reliable coverage without extra complexity</li>
-              </ul>
-              <p class="plan-best-for">
-                <strong>Best for:</strong> Small businesses that want a straightforward phone assistant to greet callers, answer FAQs, and take simple appointment requests.
-              </p>
-              <div class="plan-buttons">
-                <button type="button" data-plan="starter">Start Starter Trial — $100/month</button>
-              </div>
-            </article>
-            <article class="plan-card">
-              <h4>Pro</h4>
-              <p class="plan-price">$150/month</p>
-              <p class="plan-trial">30-day free trial</p>
-              <p class="plan-tagline">Smarter conversations that capture leads and connect the right calls</p>
-              <ul class="plan-features">
-                <li>Holds natural, back-and-forth conversations</li>
-                <li>Asks follow-up questions to gather what you need</li>
-                <li>Collects detailed appointment information</li>
-                <li>Captures leads so you can follow up with confidence</li>
-                <li>Forwards calls when a live person should take over</li>
-                <li>Supports a custom personality and tailored call scripts</li>
-              </ul>
-              <p class="plan-best-for">
-                <strong>Best for:</strong> Growing businesses that need stronger lead capture, call forwarding, and a voice that sounds like your brand.
-              </p>
-              <div class="plan-buttons">
-                <button type="button" data-plan="pro">Start Pro Trial — $150/month</button>
-              </div>
-            </article>
-            <article class="plan-card plan-card--featured">
-              <h4>Premium</h4>
-              <p class="plan-price">$200/month</p>
-              <p class="plan-trial">30-day free trial</p>
-              <p class="plan-tagline">Advanced AI support for multi-location and high-touch service</p>
-              <ul class="plan-features">
-                <li>Routes calls across multiple locations</li>
-                <li>Supports custom workflows tailored to how you operate</li>
-                <li>Includes monthly optimization to keep performance sharp</li>
-                <li>Dedicated support when you need a helping hand</li>
-                <li>Advanced personality tuning for a polished brand voice</li>
-                <li>Automated booking (coming soon)</li>
-              </ul>
-              <p class="plan-best-for">
-                <strong>Best for:</strong> Established or multi-location businesses that want a more powerful phone experience, ongoing refinement, and priority support.
-              </p>
-              <div class="plan-buttons">
-                <button type="button" data-plan="premium">Start Premium Trial — $200/month</button>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="plan-group">
-          <h3 class="plan-group-title">Duo Bundle</h3>
-          <p class="plan-group-intro">
-            Full Chatbot plus your chosen Voicebot tier&mdash;website and phone covered together.
-          </p>
-          <div class="plan-grid">
-            <article class="plan-card">
-              <h4>Duo Starter</h4>
-              <p class="plan-price">$130/month</p>
-              <p class="plan-trial">30-day free trial</p>
-              <p class="plan-tagline">Full Chatbot + Voicebot Starter</p>
-              <ul class="plan-features">
-                <li>Complete website chatbot experience</li>
-                <li>Answers common phone questions from your business information</li>
-                <li>Collects basic appointment details from callers</li>
-                <li>Short, clear phone conversations with a friendly default personality</li>
-                <li>One dashboard for website chat and phone coverage</li>
-              </ul>
-              <p class="plan-best-for">
-                <strong>Best for:</strong> Small businesses that want website chat and simple phone coverage without paying for two separate tools.
-              </p>
-              <div class="plan-buttons">
-                <button type="button" data-plan="duo_starter">Start Duo Starter — $130/month</button>
-              </div>
-            </article>
-            <article class="plan-card">
-              <h4>Duo Pro</h4>
-              <p class="plan-price">$170/month</p>
-              <p class="plan-trial">30-day free trial</p>
-              <p class="plan-tagline">Full Chatbot + Voicebot Pro</p>
-              <ul class="plan-features">
-                <li>Complete website chatbot experience</li>
-                <li>Natural phone conversations with follow-up questions</li>
-                <li>Detailed appointment intake and lead capture</li>
-                <li>Call forwarding when someone should speak with you</li>
-                <li>Custom personality and tailored call scripts</li>
-              </ul>
-              <p class="plan-best-for">
-                <strong>Best for:</strong> Growing businesses that want a polished website assistant and a smarter phone experience in one package.
-              </p>
-              <div class="plan-buttons">
-                <button type="button" data-plan="duo_pro">Start Duo Pro — $170/month</button>
-              </div>
-            </article>
-            <article class="plan-card plan-card--featured">
-              <h4>Duo Premium</h4>
-              <p class="plan-price">$220/month</p>
-              <p class="plan-trial">30-day free trial</p>
-              <p class="plan-tagline">Full Chatbot + Voicebot Premium</p>
-              <ul class="plan-features">
-                <li>Complete website chatbot experience</li>
-                <li>Multi-location call routing</li>
-                <li>Custom workflows tailored to your operations</li>
-                <li>Monthly optimization and dedicated support</li>
-                <li>Advanced personality tuning, with automated booking coming soon</li>
-              </ul>
-              <p class="plan-best-for">
-                <strong>Best for:</strong> Multi-location or high-volume businesses that want the strongest combined website and phone experience.
-              </p>
-              <div class="plan-buttons">
-                <button type="button" data-plan="duo_premium">Start Duo Premium — $220/month</button>
-              </div>
-            </article>
-          </div>
-        </div>
-        <p class="plan-checkout-status" id="plan-checkout-status" role="status" aria-live="polite"></p>
-      </section>
-      <p class="login-note">
-        Already have an account?
-        <span class="login-note-links">
-          <a href="https://ai-platform-frontend-uaaa.onrender.com/login-chatbot.html">Chatbot Login</a>
-          <a href="https://ai-platform-frontend-uaaa.onrender.com/login-voicebot.html">Voicebot Login</a>
-          <a href="https://ai-platform-frontend-uaaa.onrender.com/login-duo.html">Duo Login</a>
-        </span>
-      </p>
-      <p class="cta-note">
-        Secure checkout powered by Stripe. Card details are never stored by Rowe AI.
-        After checkout, you&rsquo;ll set up your account with your email, password, business name, and business phone number.
-      </p>
-
-      <section class="contact">
-        <h2>Contact Rowe AI</h2>
-        <p>(1)226-343-9977</p>
-        <p><a href="mailto:support@roweai.ca">support@roweai.ca</a></p>
-      </section>
-    </main>
-  </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
-    <p>
-      <a href="https://ai-platform-frontend-uaaa.onrender.com/login-chatbot.html">Chatbot Login</a>
-      &nbsp;|&nbsp;
-      <a href="https://ai-platform-frontend-uaaa.onrender.com/login-voicebot.html">Voicebot Login</a>
-      &nbsp;|&nbsp;
-      <a href="https://ai-platform-frontend-uaaa.onrender.com/login-duo.html">Duo Login</a>
-    </p>
-    <nav class="legal-links" aria-label="Legal policies">
-      <a href="/legal/terms-of-service.pdf" target="_blank" rel="noopener">Terms of Service</a>
-      <a href="/legal/privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a>
-      <a href="/legal/acceptable-use-policy.pdf" target="_blank" rel="noopener">Acceptable Use Policy</a>
-      <a href="/legal/refund-cancellation-policy.pdf" target="_blank" rel="noopener">Refund &amp; Cancellation Policy</a>
-      <a href="/legal/data-handling-security-policy.pdf" target="_blank" rel="noopener">Data Handling &amp; Security Policy</a>
-      <a href="/legal/onboarding-disclosure.pdf" target="_blank" rel="noopener">Onboarding Disclosure</a>
-      <a href="/legal/sanctions-compliance-statement.pdf" target="_blank" rel="noopener">Sanctions Compliance Statement</a>
-      <a href="/legal/liability-waiver.pdf" target="_blank" rel="noopener">Liability Waiver</a>
+    <nav class="legal-links" aria-label="Legal">
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
+      <a href="/restricted-use/">Restricted Use Policy</a>
     </nav>
-    <p>
-      Support: <a href="mailto:support@roweai.ca">support@roweai.ca</a>
-    </p>
-    <p>&copy;2026 Rowe AI - All Rights Reserved.</p>
+    <p class="copyright">© Rowe AI</p>
+    <p class="copyright">All Rights Reserved</p>
   </footer>
-<script src="https://ai-platform-frontend-uaaa.onrender.com/js/device-fingerprint.js"></script>
-<script>
-  (function () {
-    var API_URL = "https://ai-platform-backend-ulqs.onrender.com";
-    var statusEl = document.getElementById("plan-checkout-status");
-    var planButtons = document.querySelectorAll(".plan-card button[data-plan]");
-    var couponInput = document.getElementById("founders-coupon-code");
-    var plansSection = document.getElementById("plans") || document.getElementById("plan-heading");
 
-    var COUPON_ELIGIBLE = {
-      starter: true,
-      pro: true,
-      premium: true,
-      duo_starter: true,
-      duo_pro: true,
-      duo_premium: true,
-    };
-
-    var urlParams = new URLSearchParams(window.location.search);
-    var referralFromUrl = urlParams.get("ref");
-    if (referralFromUrl) {
-      sessionStorage.setItem("rowe_referral_code", referralFromUrl.trim());
-    }
-
-    function scrollToPlans() {
-      if (!plansSection) return;
-      plansSection.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-
-    function shouldScrollToPlans() {
-      if (urlParams.get("checkout") === "cancelled") return true;
-      var hash = (window.location.hash || "").replace(/^#/, "");
-      return hash === "plans" || hash === "plan-heading";
-    }
-
-    if (shouldScrollToPlans()) {
-      window.setTimeout(scrollToPlans, 50);
-    }
-
-    window.addEventListener("hashchange", function () {
-      if (shouldScrollToPlans()) scrollToPlans();
-    });
-
-    function setStatus(message, isError) {
-      if (!statusEl) return;
-      statusEl.textContent = message || "";
-      statusEl.classList.toggle("is-error", !!isError);
-    }
-
-    function setButtonsDisabled(disabled) {
-      planButtons.forEach(function (btn) {
-        btn.disabled = disabled;
-      });
-    }
-
-    async function startCheckout(planType) {
-      setStatus("Redirecting to secure checkout...");
-      setButtonsDisabled(true);
-
-      try {
-        var referralCode =
-          sessionStorage.getItem("rowe_referral_code") || referralFromUrl || null;
-        var deviceFingerprint = await RoweDeviceFingerprint.getDeviceFingerprint();
-        var payload = {
-          referral_code: referralCode,
-          device_fingerprint: deviceFingerprint,
-          plan_type: planType,
-        };
-        var couponCode = (couponInput && couponInput.value || "").trim();
-        if (couponCode && COUPON_ELIGIBLE[planType]) {
-          payload.couponCode = couponCode;
-        }
-        var response = await fetch(API_URL + "/create-checkout-session", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload),
-        });
-        var data = await response.json();
-        if (!response.ok) {
-          throw new Error(data.detail || "Unable to start checkout.");
-        }
-        if (data.url) {
-          window.location.href = data.url;
-          return;
-        }
-        throw new Error("No checkout URL returned.");
-      } catch (err) {
-        console.error("Checkout error:", err);
-        setStatus(err.message || "Unable to start checkout. Please try again.", true);
-        setButtonsDisabled(false);
-      }
-    }
-
-    planButtons.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        startCheckout(btn.getAttribute("data-plan"));
-      });
-    });
-  })();
-</script>
-<script>
-  window.addEventListener("load", function () {
-    var script = document.createElement("script");
-    script.src = "https://ai-platform-frontend-uaaa.onrender.com/widget.js?v=20260625";
-    script.setAttribute("data-business", "rowe_ai_website");
-    document.body.appendChild(script);
-
-    var checks = 0;
-    var timer = setInterval(function () {
-      checks += 1;
-      var iframe = document.getElementById("rowe-ai-chat-widget");
-      if (iframe) {
-        if (!iframe.dataset.roweReady) {
-          iframe.dataset.roweReady = "1";
-          iframe.style.display = "none";
-        }
-        clearInterval(timer);
-      }
-      if (checks > 40) {
-        clearInterval(timer);
-      }
-    }, 100);
-  });
-</script>
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
+    <figure class="lightbox-frame">
+      <img alt="" />
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <div class="lightbox-controls">
+      <button type="button" data-prev>Previous</button>
+      <button type="button" data-close>Close</button>
+      <button type="button" data-next>Next</button>
+    </div>
+  </dialog>
+  <script src="/js/site.js"></script>
 </body>
 </html>
