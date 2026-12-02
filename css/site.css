@@ -201,12 +201,23 @@ main,
 }
 
 .tagline {
-  margin: 0 auto 1.15rem;
+  margin: 0 auto 0.85rem;
   font-family: var(--display);
   font-size: clamp(1.45rem, 3vw, 2rem);
   font-weight: 500;
   line-height: 1.25;
   color: #3d3122;
+}
+
+.hero-lead {
+  margin: 0 auto 1.2rem;
+  max-width: 38rem;
+  color: #3d3122;
+}
+
+#create .audience {
+  justify-content: center;
+  margin-top: 0;
 }
 
 .actions {
